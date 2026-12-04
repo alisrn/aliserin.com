@@ -2,6 +2,7 @@
 <!--
   PUBLISHED at https://aliserin.com/mearcher/privacy/ (repo alisrn/aliserin.com, mearcher/privacy/index.html) since
   2026-11-21. Same text as .dev/docs/privacy/PRIVACY_POLICY.md — keep the three in step.
+  Text of 2026-12-04 (the anonymous game statistics added; day-level counters, no per-event record): published 2026-12-04 together with build 1.0 (26) and the Worker's STATS switched on.
   Self-contained: no scripts, no external requests, no tracking.
 -->
 <html lang="tr">
@@ -57,7 +58,7 @@
 
 <section id="tr" lang="tr">
 <h1>MeArcher — Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 3 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 4 Aralık 2026</p>
 
 <p>Bu metin, MeArcher okçuluk oyununun (iOS, paket kimliği <code>com.aliserin.mearcher</code>) hangi verileri nasıl
 işlediğini anlatır ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni yerine de
@@ -70,14 +71,28 @@ sorumlusudur.</p>
 
 <h2>Oyunun kendisi ne saklar</h2>
 <ul>
-  <li>Analiz ya da çökme raporlama aracı <strong>yoktur</strong>. Hesap açmak zorunlu değildir: sıralamaya katılmadığınız sürece oyun sunucumuza sizinle ilgili hiçbir şey göndermez (aşağıdaki "Çevrimiçi hesap, sıralama ve bulut yedeği" bölümüne bakın).</li>
+  <li>Üçüncü taraf bir analiz ya da çökme raporlama aracı <strong>yoktur</strong>. Oyun, kendi sunucumuza <strong>kimliğe bağlanmayan</strong> oyun istatistikleri gönderir; bunlar sizinle ilişkilendirilemez ve ayarlardan kapatılabilir (aşağıdaki "Anonim oyun istatistikleri" bölümü). Hesap açmak zorunlu değildir: sıralamaya katılmadığınız sürece sunucumuza sizinle ilişkilendirilebilecek hiçbir şey gitmez (aşağıdaki "Çevrimiçi hesap, sıralama ve bulut yedeği" bölümüne bakın).</li>
   <li>İlerlemeniz, oyun içi paranız (akçe) ve ayarlarınız <strong>cihazınızda</strong> saklanır; sıralamaya katılmadığınız sürece cihazdan çıkmaz. Bu kaydı isterseniz kendiniz bir metin kodu olarak dışa aktarıp başka bir cihaza aktarabilirsiniz; bunu siz yapmadıkça kod hiçbir yere gönderilmez.</li>
   <li>Nişan almak için hareket sensörleri (jiroskop) kullanılır; bu veri yalnızca anlık olarak cihazda işlenir, saklanmaz ve gönderilmez.</li>
   <li>Uygulamayı silmek, oyunun cihazınızda sakladığı her şeyi siler. Çevrimiçi hesabınız varsa o ayrıca, oyunun içinden silinir (aşağıya bakın).</li>
 </ul>
 
+<h2>Anonim oyun istatistikleri</h2>
+<p>Oyunu iyileştirmek için (hangi etabın gereğinden zor olduğunu, yeni oyuncuların nerede takıldığını, oyunun hangi telefonlarda akıcı çalıştığını görmek için) oyun, kendi sunucumuza <strong>kimliğe bağlanmayan</strong> istatistikler gönderir. Bu istatistikler baştan kimliksiz toplanır ve hiçbir zaman bir kişiyle ilişkilendirilmez.</p>
+<p><strong>Gönderilenler:</strong></p>
+<ul>
+  <li>Günde bir kez: oyunu kurduğunuz hafta, kurulumdan beri kaçıncı gün olduğu, oyunun sürümü, platform, dil ve grafik kademesi.</li>
+  <li>İlk oturumda bir kez: ilk atış, ilk isabet, ilk tur ve ilk yıldız gibi adımlara ulaşıldığı.</li>
+  <li>Her tur için: etap, yay sınıfı, puan, yıldız, ok sayısı, süre, nişangâhın takılı olup olmadığı ve kaçıncı deneme olduğu; tur yarıda bırakılırsa kaçıncı okta bırakıldığı.</li>
+  <li>Oturum bitince: oturumun süresi (bir aralık olarak), tur sayısı, telefonun dikey ya da yatay tutulduğu sürenin payı ve jiroskopun açık olup olmadığı.</li>
+  <li>Oyun içi akçenin nereden kazanılıp neye harcandığı, menülerde hangi bölümlerin açıldığı, ödüllü reklamın önerilip izlenip izlenmediği, sahnelerin yüklenme süresi ve ortalama kare hızı.</li>
+</ul>
+<p><strong>Gönderilmeyenler:</strong> oyuncu kimliği, takma ad, reklam kimliği (IDFA), cihaz kimliği ya da başka herhangi bir kalıcı tanımlayıcı; konum; yazdığınız hiçbir metin. İnternet adresiniz (IP) her internet isteğinde olduğu gibi sunucuya ulaşır, ancak istatistiklerle birlikte yazılmaz. Olaylar birbirine bağlanmaz, bu yüzden bir kişinin oyundaki yolu izlenemez. Raporlarda yalnızca toplam sayılar görülür ve çok küçük gruplar gösterilmez.</p>
+<p><strong>Nerede ve ne kadar.</strong> Sunucuda tek tek olay tutulmaz: gelen her olay, o günün toplam sayılarından birini (örneğin "bugün 2. etabı 3 yıldızla bitiren tur sayısı") bir artırır ve hemen unutulur. Bu toplamlar Cloudflare'in Avrupa Birliği içindeki altyapısında, çevrimiçi hesaplarla aynı veritabanının ayrı bir tablosunda, yalnızca bizim adımıza tutulur ve süresiz saklanabilir. Satılmaz, reklam için kullanılmaz, kimseyle paylaşılmaz.</p>
+<p><strong>Kapatmak.</strong> Oyunun ayarlarındaki <strong>"Anonim oyun istatistikleri"</strong> anahtarıyla istediğiniz an kapatabilirsiniz; kapalıyken hiçbir istatistik gönderilmez. Kapatmak oyunu hiçbir şekilde kısıtlamaz.</p>
+
 <h2>Çevrimiçi hesap, sıralama ve bulut yedeği</h2>
-<p><strong>Ne zaman başlar.</strong> Sıralamaya katılmadığınız (bir takma ad seçmediğiniz ya da hesabınızı Apple ile bağlamadığınız) sürece oyun sunucumuza sizinle ilgili hiçbir şey göndermez; sunucuda size ait hiçbir kayıt olmaz. Oyun bu sırada yalnızca herkese açık bilgileri okur: haftalık yarışmanın takvimini ve, açtığınızda, sıralama tablolarını. Bu isteklerde kimliğiniz ya da oyun verileriniz bulunmaz; her internet isteğinde olduğu gibi internet adresiniz (IP) sunucuya ulaşır, yalnızca kötüye kullanımı sınırlamak için anlık olarak kullanılır ve kaydedilmez.</p>
+<p><strong>Ne zaman başlar.</strong> Sıralamaya katılmadığınız (bir takma ad seçmediğiniz ya da hesabınızı Apple ile bağlamadığınız) sürece oyun sunucumuza sizinle ilişkilendirilebilecek hiçbir şey göndermez; sunucuda size ait hiçbir kayıt olmaz (kimliksiz oyun istatistikleri için yukarıdaki bölüme bakın). Oyun bu sırada yalnızca herkese açık bilgileri okur: haftalık yarışmanın takvimini ve, açtığınızda, sıralama tablolarını. Bu isteklerde kimliğiniz ya da oyun verileriniz bulunmaz; her internet isteğinde olduğu gibi internet adresiniz (IP) sunucuya ulaşır, yalnızca kötüye kullanımı sınırlamak için anlık olarak kullanılır ve kaydedilmez.</p>
 <p><strong>Katıldığınızda tuttuklarımız:</strong></p>
 <ul>
   <li>Rastgele üretilmiş bir oyuncu kimliği ve telefonunuzun bu hesabı açtığı gizli anahtarın özeti (anahtarın kendisi yalnızca telefonunuzda durur).</li>
@@ -104,7 +119,7 @@ sorumlusudur.</p>
 <h2>Reklamlar ve Google'ın topladığı veriler</h2>
 <p>Oyun, Google AdMob üzerinden iki tür reklam gösterir: isteyerek izlediğiniz <strong>ödüllü video</strong> (bir etabın taban ödülünü ikiye katlar ya da menülerdeki "İzle &amp; kazan" ile 40 akçe verir — bu ikincisi günde en çok 3; ikisi birlikte günde en çok 5) ve turlar <strong>arasında</strong> gösterilen <strong>geçiş
 reklamı</strong> (en çok 3 turda bir ve 4 dakikada bir; ilk oturumda ve oyun sırasında asla). Banner reklam yoktur. "Reklamsız" satın alındığında geçiş reklamları kalkar; isteyerek izlediğiniz ödüllü reklamlar kalır.
-Google'ın reklam SDK'sı (ve onunla gelen izin aracı, UMP) sıralamaya katılmadığınız sürece uygulamanın cihaz dışına sizinle ilgili veri gönderen <strong>tek</strong> parçasıdır.</p>
+Google'ın reklam SDK'sı (ve onunla gelen izin aracı, UMP) sıralamaya katılmadığınız sürece uygulamanın cihaz dışına sizinle ilişkilendirilebilecek veri gönderen <strong>tek</strong> parçasıdır (kimliksiz oyun istatistikleri için yukarıdaki "Anonim oyun istatistikleri" bölümüne bakın).</p>
 <p>Google'ın kendi açıklamasına göre bu SDK şunları toplayabilir:</p>
 <ul>
   <li><strong>Cihaz tanımlayıcıları:</strong> izin verirseniz reklam kimliği (IDFA) ve uygulamaya/geliştiriciye bağlı
@@ -132,6 +147,7 @@ ve uygulamalardaki bilgileri nasıl kullanır</a>.</p>
     rıza olmadan gösterilen kişiselleştirilmemiş reklamlar, reklam ölçümü ve sahtekârlığın önlenmesi gibi bazı
     işlemeler için kendi <strong>meşru menfaatine</strong> dayandığını belirtir; bu, Google'ın kendi işlemesidir.</li>
   <li><strong>Çevrimiçi hesap:</strong> Sıralamaya katıldığınızda hesap, sıralama, yarışma, düello, arkadaşlık, geri bildirim ve yedek verileriniz, kendi isteğinizle kullandığınız bu hizmetin sunulabilmesi için işlenir (KVKK m.5/2-c; GDPR m.6/1-b). Bildirimler telefonunuzda verdiğiniz izne dayanır; izni istediğiniz zaman geri alabilirsiniz.</li>
+  <li><strong>Anonim oyun istatistikleri:</strong> Baştan kimliksiz toplanır ve hiçbir kişiyle ilişkilendirilemez; amacı yalnızca oyunun kendisini ölçüp iyileştirmektir, başka verilerle birleştirilmez. Ayarlardaki anahtarla istediğiniz an kapatarak buna itiraz edebilirsiniz.</li>
 </ul>
 
 <h2>Seçenekleriniz</h2>
@@ -147,10 +163,11 @@ ve uygulamalardaki bilgileri nasıl kullanır</a>.</p>
     <a href="https://adssettings.google.com" rel="noreferrer">Reklam Merkezim</a> üzerinden yönetebilirsiniz.</li>
   <li>Reklam izni vermemek oyunu kısıtlamaz; yalnızca reklamlar kişiselleştirilmez.</li>
   <li><strong>Bildirimler:</strong> Oyun bildirim iznini, ilk kez gerektiğinde (örneğin bir arkadaşlık isteğinden sonra) sorar. Bildirimleri oyunun ayarlarından ya da telefonunuzun <strong>Ayarlar → Bildirimler</strong> bölümünden istediğiniz zaman kapatabilirsiniz; izin vermemek oyunu kısıtlamaz.</li>
+  <li><strong>Anonim oyun istatistikleri:</strong> oyunun ayarlarındaki <strong>"Anonim oyun istatistikleri"</strong> anahtarıyla istediğiniz an kapatabilirsiniz; kapatmak oyunu kısıtlamaz.</li>
 </ul>
 
 <h2>Yurt dışına aktarım ve saklama süresi</h2>
-<p>Sıralamaya katılmadığınız sürece oyun hiçbir veriyi cihaz dışında saklamaz. Katıldığınızda çevrimiçi hesabınızın verileri, hesabınız durduğu sürece Cloudflare'in Avrupa Birliği içindeki altyapısında saklanır. Bildirimler Apple'ın bildirim servisi üzerinden iletilir. Reklam SDK'sının gönderdiği veriler Google'ın Türkiye dışındaki (ABD
+<p>Sıralamaya katılmadığınız sürece oyun sizinle ilişkilendirilebilecek hiçbir veriyi cihaz dışında saklamaz. Kimliksiz oyun istatistiklerinin günlük toplamları da aynı altyapıda, Avrupa Birliği içinde tutulur; tek tek olay saklanmaz. Katıldığınızda çevrimiçi hesabınızın verileri, hesabınız durduğu sürece Cloudflare'in Avrupa Birliği içindeki altyapısında saklanır. Bildirimler Apple'ın bildirim servisi üzerinden iletilir. Reklam SDK'sının gönderdiği veriler Google'ın Türkiye dışındaki (ABD
 dahil) sunucularında işlenir ve Google'ın gizlilik politikasında belirttiği sürelerce saklanır.</p>
 
 <h2>Çocuklar</h2>
@@ -165,7 +182,7 @@ otomatik analizle aleyhinize çıkan sonuca itiraz etme ve zararınızın gideri
 kapsamındaysanız erişim, düzeltme, silme, kısıtlama, taşınabilirlik, itiraz ve rızanızı geri alma haklarınız
 vardır.</p>
 <p>Başvurularınızı <strong><a href="mailto:support@aliserin.com">support@aliserin.com</a></strong> adresine gönderin; en geç 30 gün içinde ücretsiz yanıtlanır.
-Sıralamaya katılmadıysanız sunucumuzda sizinle ilgili veri yoktur: oyunun verisi cihazınızdadır. Katıldıysanız hesabınızı ve bütün verilerini oyunun içinden kendiniz silebilirsiniz (Ayarlar → Hesap → "Hesabı sil"). Google'ın tuttuğu veriler için Google'ın araçlarını (<a href="https://adssettings.google.com" rel="noreferrer">Reklam Merkezim</a>,
+Sıralamaya katılmadıysanız sunucumuzda sizinle ilgili veri yoktur: oyunun verisi cihazınızdadır. Anonim oyun istatistikleri kimseye bağlanmadığı için tek bir kişiye göre bulunamaz ya da silinemez; gönderilmelerini ayarlardan durdurabilirsiniz. Katıldıysanız hesabınızı ve bütün verilerini oyunun içinden kendiniz silebilirsiniz (Ayarlar → Hesap → "Hesabı sil"). Google'ın tuttuğu veriler için Google'ın araçlarını (<a href="https://adssettings.google.com" rel="noreferrer">Reklam Merkezim</a>,
 <a href="https://policies.google.com/privacy" rel="noreferrer">Google Gizlilik Politikası</a>) kullanabilirsiniz.
 Kişisel Verileri Koruma Kurulu'na veya (AB'deyseniz) kendi ülkenizin veri koruma otoritesine şikâyette
 bulunabilirsiniz.</p>
@@ -182,7 +199,7 @@ sayfada, yeni yürürlük tarihiyle yayımlanır.</p>
 
 <section id="en" lang="en">
 <h1>MeArcher — Privacy Policy</h1>
-<p class="meta">Effective date: 3 December 2026</p>
+<p class="meta">Effective date: 4 December 2026</p>
 
 <p>This policy explains what data the MeArcher archery game (iOS, bundle id <code>com.aliserin.mearcher</code>)
 processes and how.</p>
@@ -194,14 +211,28 @@ it processes.</p>
 
 <h2>What the game itself stores</h2>
 <ul>
-  <li>There is <strong>no</strong> analytics or crash-reporting tool. An account is optional: until you join the boards the game sends nothing about you to our server (see "Online account, boards and cloud backup" below).</li>
+  <li>There is <strong>no</strong> third-party analytics or crash-reporting tool. The game sends <strong>unidentified</strong> game statistics to our own server; they cannot be tied to you and can be switched off in the settings (see "Anonymous game statistics" below). An account is optional: until you join the boards nothing that could be tied to you reaches our server (see "Online account, boards and cloud backup" below).</li>
   <li>Your progress, in-game currency (akçe) and settings are stored <strong>on your device</strong>; until you join the boards they never leave it. You can export the save yourself as a text code and import it on another device; unless you do, it goes nowhere.</li>
   <li>The motion sensors (gyroscope) are used for aiming; their readings are processed on the device in the moment, never stored or sent.</li>
   <li>Deleting the app deletes everything the game stored on your device. An online account, if you have one, is deleted separately, from inside the game (see below).</li>
 </ul>
 
+<h2>Anonymous game statistics</h2>
+<p>To improve the game (to see which stage is harder than it should be, where new players get stuck and on which phones the game runs smoothly) the game sends <strong>unidentified</strong> statistics to our own server. They are collected without any identity from the start and are never tied to a person.</p>
+<p><strong>What is sent:</strong></p>
+<ul>
+  <li>Once a day: the week you installed the game, how many days have passed since, the game's version, the platform, the language and the graphics level.</li>
+  <li>Once, in your first session: that steps such as the first shot, the first hit, the first round and the first star were reached.</li>
+  <li>For each round: the stage, the bow class, the score, the stars, the number of arrows, the duration, whether a sight was fitted and which attempt it was; if a round is abandoned, at which arrow.</li>
+  <li>When a session ends: its length (as a range), the number of rounds, the share of time the phone was held upright or sideways, and whether the gyroscope was on.</li>
+  <li>Where in-game akçe was earned and what it was spent on, which parts of the menus were opened, whether a rewarded ad was offered and watched, how long scenes took to load and the average frame rate.</li>
+</ul>
+<p><strong>What is not sent:</strong> a player id, nickname, advertising identifier (IDFA), device identifier or any other lasting identifier; location; anything you type. Your internet address (IP) reaches the server as with any internet request but is not written with the statistics. Events are not linked to each other, so no one's path through the game can be followed. Reports show totals only, and very small groups are not shown.</p>
+<p><strong>Where and for how long.</strong> No single event is kept on the server: each one that arrives adds one to a total for that day (for example "rounds of stage 2 finished with 3 stars today") and is then forgotten. The totals are kept on Cloudflare's infrastructure within the European Union, in a separate table of the same database as the online accounts, on our behalf only, and may be kept indefinitely. They are not sold, not used for advertising and not shared with anyone.</p>
+<p><strong>Switching it off.</strong> You can switch it off at any time with <strong>"Anonymous game statistics"</strong> in the game's settings; while it is off no statistics are sent. Switching it off does not limit the game in any way.</p>
+
 <h2>Online account, boards and cloud backup</h2>
-<p><strong>When it starts.</strong> Until you join the boards (choose a nickname, or link your account with Apple) the game sends nothing about you to our server and the server holds no record of you. In that time the game only reads public information: the weekly competition's calendar and, when you open them, the boards. These requests carry no identity and none of your game data; as with any internet request your internet address (IP) reaches the server, where it is used in the moment to limit abuse only and is not kept.</p>
+<p><strong>When it starts.</strong> Until you join the boards (choose a nickname, or link your account with Apple) the game sends nothing that could be tied to you to our server and the server holds no record of you (for the unidentified game statistics see the section above). In that time the game only reads public information: the weekly competition's calendar and, when you open them, the boards. These requests carry no identity and none of your game data; as with any internet request your internet address (IP) reaches the server, where it is used in the moment to limit abuse only and is not kept.</p>
 <p><strong>What we keep once you join:</strong></p>
 <ul>
   <li>A randomly generated player id and a digest of the secret key your phone opens the account with (the key itself stays on your phone).</li>
@@ -227,7 +258,7 @@ it processes.</p>
 
 <h2>Ads and what Google collects</h2>
 <p>The game shows two kinds of ads through Google AdMob: a <strong>rewarded video</strong> you choose to watch (it doubles a stage's base reward, or pays 40 akçe through "Watch &amp; earn" in the menus — the latter at most 3 a day; the two together at most 5 a day) and an <strong>interstitial</strong> shown <strong>between</strong>
-rounds (at most once every 3 rounds and every 4 minutes; never in your first session and never during play). There are no banners. Buying "No ads" removes the interstitials; the rewarded ads you choose to watch stay. Google's ad SDK (with its consent tool, UMP) is, until you join the boards, the <strong>only</strong> part of the app that sends data about you off your device.</p>
+rounds (at most once every 3 rounds and every 4 minutes; never in your first session and never during play). There are no banners. Buying "No ads" removes the interstitials; the rewarded ads you choose to watch stay. Google's ad SDK (with its consent tool, UMP) is, until you join the boards, the <strong>only</strong> part of the app that sends data that could be tied to you off your device (for the unidentified game statistics see "Anonymous game statistics" above).</p>
 <p>According to Google's own disclosure, the SDK may collect:</p>
 <ul>
   <li><strong>Device identifiers:</strong> the advertising identifier (IDFA) if you allow it, and other app- or
@@ -255,6 +286,7 @@ uses information from sites or apps that use its services</a>.</p>
     takes place under Google's safeguards as required by KVKK Art. 9. Serving non-personalised ads relies on the
     developer's legitimate interest in offering the game for free.</li>
   <li><strong>Online account:</strong> once you join the boards, your account, board, competition, duel, friend, feedback and backup data is processed in order to provide the service you asked for (KVKK Art. 5/2-c; GDPR Art. 6(1)(b)). Notifications rely on the permission you give on your phone; you can withdraw it at any time.</li>
+  <li><strong>Anonymous game statistics:</strong> collected without any identity from the start and cannot be tied to anyone; their only purpose is to measure and improve the game itself, and they are not combined with other data. You can object at any time by switching them off in the settings.</li>
 </ul>
 
 <h2>Your choices</h2>
@@ -269,10 +301,11 @@ uses information from sites or apps that use its services</a>.</p>
     <a href="https://adssettings.google.com" rel="noreferrer">My Ad Center</a>.</li>
   <li>Refusing ad consent does not limit the game; the ads are simply not personalised.</li>
   <li><strong>Notifications:</strong> the game asks for the notification permission when it is first needed (for example after a friend request). You can turn notifications off at any time in the game's settings or in your phone's <strong>Settings → Notifications</strong>; refusing does not limit the game.</li>
+  <li><strong>Anonymous game statistics:</strong> switch them off at any time with <strong>"Anonymous game statistics"</strong> in the game's settings; doing so does not limit the game.</li>
 </ul>
 
 <h2>Transfers abroad and retention</h2>
-<p>Until you join the boards the game keeps no data off your device. Once you join, your online account's data is kept on Cloudflare's infrastructure within the European Union for as long as the account exists. Notifications are delivered through Apple's notification service. Data sent by the ad SDK is processed on Google's servers outside Türkiye
+<p>Until you join the boards the game keeps no data that could be tied to you off your device. The daily totals of the unidentified game statistics are kept on the same infrastructure within the European Union; no single event is stored. Once you join, your online account's data is kept on Cloudflare's infrastructure within the European Union for as long as the account exists. Notifications are delivered through Apple's notification service. Data sent by the ad SDK is processed on Google's servers outside Türkiye
 (including in the United States) and kept for the periods set out in Google's privacy policy.</p>
 
 <h2>Children</h2>
@@ -285,7 +318,7 @@ data Google holds).</p>
 withdraw consent at any time. Under KVKK Art. 11 you have the right to learn whether your data is processed, to
 request information about it, its purpose and recipients, to have it corrected, erased or destroyed and those
 recipients notified, to object to an adverse result of automated analysis, and to claim compensation.</p>
-<p>Send requests to <strong><a href="mailto:support@aliserin.com">support@aliserin.com</a></strong>; they are answered free of charge within 30 days. If you have not joined the boards we hold no data about you on any server: the game's data is on your device. If you have, you can delete your account and all of its data yourself from inside the game (Settings → Account → "Delete account"). For data Google holds you can use
+<p>Send requests to <strong><a href="mailto:support@aliserin.com">support@aliserin.com</a></strong>; they are answered free of charge within 30 days. If you have not joined the boards we hold no data about you on any server: the game's data is on your device. The anonymous game statistics are tied to no one, so they cannot be found or deleted for a single person; you can stop them being sent in the settings. If you have, you can delete your account and all of its data yourself from inside the game (Settings → Account → "Delete account"). For data Google holds you can use
 Google's tools (<a href="https://adssettings.google.com" rel="noreferrer">My Ad Center</a>,
 <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a>). You may complain to the
 Turkish Personal Data Protection Board or to the data protection authority of your country.</p>
