@@ -29,6 +29,13 @@
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .75rem; letter-spacing: -.01em; }
   p { margin: 0 0 .5rem; }
   .en { color: var(--muted); }
+  .store {
+    display: inline-flex; flex-direction: column; align-items: center; margin: 1.5rem 0 0; padding: .7rem 1.6rem;
+    border-radius: 999px; background: var(--link); color: var(--bg); text-decoration: none; line-height: 1.3;
+    box-shadow: 0 4px 16px rgba(0,0,0,.14);
+  }
+  .store b { font-size: 1.05rem; }
+  .store small { font-size: .85rem; opacity: .85; }
   nav { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; margin: 1.75rem 0 2.5rem; }
   nav a {
     display: inline-block; padding: .45rem 1rem; border: 1px solid var(--rule); border-radius: 999px;
@@ -42,8 +49,12 @@
 <main>
   <img src="/mearcher/icon.png" alt="" width="120" height="120">
   <h1>MeArcher</h1>
-  <p lang="tr">Telefon için birinci şahıs okçuluk oyunu: gerçek yaylar, gerçek balistik. Yakında App Store'da.</p>
-  <p lang="en" class="en">A first-person archery game for phones: real bows, real ballistics. Coming soon to the App Store.</p>
+  <p lang="tr">Telefon için birinci şahıs okçuluk oyunu: gerçek yaylar, gerçek balistik. iPhone için App&nbsp;Store'da.</p>
+  <p lang="en" class="en">A first-person archery game for phones: real bows, real ballistics. Now on the App&nbsp;Store for iPhone.</p>
+  <a class="store" href="https://apps.apple.com/app/id6834783186">
+    <b lang="tr">App Store'da indir</b>
+    <small lang="en">Download on the App Store</small>
+  </a>
   <nav>
     <a href="/mearcher/privacy/#tr" hreflang="tr" lang="tr">Gizlilik Politikası</a>
     <a href="/mearcher/privacy/#en" hreflang="en" lang="en">Privacy Policy</a>
